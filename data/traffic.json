@@ -5,25 +5,81 @@
     "from": "Thamarassery",
     "to": "Vythiri",
     "lengthKm": 30.6,
-    "travelMin": 64,
-    "freeFlowMin": 64,
+    "travelMin": 71,
+    "freeFlowMin": 71,
     "delayMin": 0,
-    "avgSpeedKmh": 28.8,
+    "avgSpeedKmh": 25.7,
     "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 54,
-    "freeFlowMin": 54,
+    "travelMin": 63,
+    "freeFlowMin": 63,
     "delayMin": 0,
-    "avgSpeedKmh": 33.9,
+    "avgSpeedKmh": 29.2,
     "sections": []
   },
-  "updated": "2026-12-05T04:38:51.466Z",
-  "incidents": [],
-  "incidentsChecked": "2026-12-05T04:38:51.493Z",
+  "updated": "2026-12-05T13:47:52.841Z",
+  "incidents": [
+    {
+      "type": "Traffic jam",
+      "description": "Stationary traffic",
+      "magnitude": "major",
+      "delayMin": 4,
+      "road": "NH766, SH29",
+      "fromTo": "Koyilandi Thamarassery Road → SH34 / Koyilandi Thamarassery Road",
+      "where": "near Thamarassery town",
+      "start": "2026-12-05T13:18:45Z",
+      "end": "2026-12-05T14:09:45Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Stationary traffic",
+      "magnitude": "major",
+      "delayMin": 2,
+      "road": "NH766, SH29",
+      "fromTo": "Lake Road → Koduvalli Road / Pozhuthana Road",
+      "where": "near Vythiri town",
+      "start": "2026-12-05T13:46:15Z",
+      "end": "2026-12-05T14:06:45Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Queuing traffic",
+      "magnitude": "moderate",
+      "delayMin": 4,
+      "road": "NH766, SH29",
+      "fromTo": "Puthuppadi → SH59",
+      "where": "near Adivaram (Churam foot)",
+      "start": "2026-12-05T13:06:15Z",
+      "end": "2026-12-05T14:06:45Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Queuing traffic",
+      "magnitude": "moderate",
+      "delayMin": 3,
+      "road": "NH766, SH29",
+      "fromTo": "Kaithapoyil Road → Puthuppadi",
+      "where": "near Churam hairpin bends",
+      "start": "2026-12-05T13:25:45Z",
+      "end": "2026-12-05T14:06:45Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Slow traffic",
+      "magnitude": "minor",
+      "delayMin": 2,
+      "road": "NH766, SH29",
+      "fromTo": "SH34 / Koyilandi Thamarassery Road → Vattoli Road",
+      "where": "near Thamarassery town",
+      "start": "2026-12-05T13:41:15Z",
+      "end": "2026-12-05T14:06:45Z"
+    }
+  ],
+  "incidentsChecked": "2026-12-05T13:47:52.891Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -31,20 +87,20 @@
         "from": "Thamarassery",
         "to": "Vythiri",
         "lengthKm": 30.6,
-        "travelMin": 64,
-        "freeFlowMin": 64,
+        "travelMin": 71,
+        "freeFlowMin": 71,
         "delayMin": 0,
-        "avgSpeedKmh": 28.8,
+        "avgSpeedKmh": 25.7,
         "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 54,
-        "freeFlowMin": 54,
+        "travelMin": 63,
+        "freeFlowMin": 63,
         "delayMin": 0,
-        "avgSpeedKmh": 33.9,
+        "avgSpeedKmh": 29.2,
         "sections": []
       }
     },
@@ -54,20 +110,20 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 201,
-        "freeFlowMin": 201,
+        "travelMin": 208,
+        "freeFlowMin": 208,
         "delayMin": 0,
-        "avgSpeedKmh": 25.2,
+        "avgSpeedKmh": 24.4,
         "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 205,
-        "freeFlowMin": 205,
+        "travelMin": 200,
+        "freeFlowMin": 200,
         "delayMin": 0,
-        "avgSpeedKmh": 24.7,
+        "avgSpeedKmh": 25.4,
         "sections": []
       }
     }
