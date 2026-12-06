@@ -5,25 +5,37 @@
     "from": "Thamarassery",
     "to": "Vythiri",
     "lengthKm": 30.6,
-    "travelMin": 55,
-    "freeFlowMin": 55,
+    "travelMin": 69,
+    "freeFlowMin": 69,
     "delayMin": 0,
-    "avgSpeedKmh": 33.4,
+    "avgSpeedKmh": 26.5,
     "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 50,
-    "freeFlowMin": 50,
+    "travelMin": 63,
+    "freeFlowMin": 63,
     "delayMin": 0,
-    "avgSpeedKmh": 36.8,
+    "avgSpeedKmh": 29.3,
     "sections": []
   },
-  "updated": "2026-12-06T02:48:55.060Z",
-  "incidents": [],
-  "incidentsChecked": "2026-12-06T02:48:55.074Z",
+  "updated": "2026-12-06T11:27:56.068Z",
+  "incidents": [
+    {
+      "type": "Traffic jam",
+      "description": "Stationary traffic",
+      "magnitude": "major",
+      "delayMin": 8,
+      "road": "NH766",
+      "fromTo": "Raheem Memorial Road → Pulapally Road",
+      "where": "near Sulthan Bathery",
+      "start": "2026-12-06T11:21:15Z",
+      "end": "2026-12-06T11:59:45Z"
+    }
+  ],
+  "incidentsChecked": "2026-12-06T11:27:56.104Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -31,20 +43,20 @@
         "from": "Thamarassery",
         "to": "Vythiri",
         "lengthKm": 30.6,
-        "travelMin": 55,
-        "freeFlowMin": 55,
+        "travelMin": 69,
+        "freeFlowMin": 69,
         "delayMin": 0,
-        "avgSpeedKmh": 33.4,
+        "avgSpeedKmh": 26.5,
         "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 50,
-        "freeFlowMin": 50,
+        "travelMin": 63,
+        "freeFlowMin": 63,
         "delayMin": 0,
-        "avgSpeedKmh": 36.8,
+        "avgSpeedKmh": 29.3,
         "sections": []
       }
     },
@@ -54,20 +66,20 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 178,
-        "freeFlowMin": 178,
+        "travelMin": 204,
+        "freeFlowMin": 204,
         "delayMin": 0,
-        "avgSpeedKmh": 28.4,
+        "avgSpeedKmh": 24.8,
         "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 185,
-        "freeFlowMin": 185,
+        "travelMin": 215,
+        "freeFlowMin": 215,
         "delayMin": 0,
-        "avgSpeedKmh": 27.4,
+        "avgSpeedKmh": 23.5,
         "sections": []
       }
     }
