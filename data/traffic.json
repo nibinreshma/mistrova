@@ -5,25 +5,25 @@
     "from": "Thamarassery",
     "to": "Vythiri",
     "lengthKm": 30.6,
-    "travelMin": 54,
-    "freeFlowMin": 54,
+    "travelMin": 52,
+    "freeFlowMin": 52,
     "delayMin": 0,
-    "avgSpeedKmh": 33.8,
+    "avgSpeedKmh": 35.3,
     "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 48,
-    "freeFlowMin": 48,
+    "travelMin": 59,
+    "freeFlowMin": 59,
     "delayMin": 0,
-    "avgSpeedKmh": 38.1,
+    "avgSpeedKmh": 31.3,
     "sections": []
   },
-  "updated": "2026-12-13T02:21:41.382Z",
+  "updated": "2026-12-13T16:27:55.170Z",
   "incidents": [],
-  "incidentsChecked": "2026-12-13T02:21:41.423Z",
+  "incidentsChecked": "2026-12-13T16:27:55.197Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -31,20 +31,20 @@
         "from": "Thamarassery",
         "to": "Vythiri",
         "lengthKm": 30.6,
-        "travelMin": 54,
-        "freeFlowMin": 54,
+        "travelMin": 52,
+        "freeFlowMin": 52,
         "delayMin": 0,
-        "avgSpeedKmh": 33.8,
+        "avgSpeedKmh": 35.3,
         "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 48,
-        "freeFlowMin": 48,
+        "travelMin": 59,
+        "freeFlowMin": 59,
         "delayMin": 0,
-        "avgSpeedKmh": 38.1,
+        "avgSpeedKmh": 31.3,
         "sections": []
       }
     },
@@ -54,20 +54,20 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 176,
-        "freeFlowMin": 176,
+        "travelMin": 172,
+        "freeFlowMin": 172,
         "delayMin": 0,
-        "avgSpeedKmh": 28.7,
+        "avgSpeedKmh": 29.4,
         "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 184,
-        "freeFlowMin": 184,
+        "travelMin": 182,
+        "freeFlowMin": 182,
         "delayMin": 0,
-        "avgSpeedKmh": 27.6,
+        "avgSpeedKmh": 27.8,
         "sections": []
       }
     }
