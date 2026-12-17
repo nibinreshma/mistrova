@@ -5,70 +5,25 @@
     "from": "Thamarassery",
     "to": "Vythiri",
     "lengthKm": 30.6,
-    "travelMin": 56,
-    "freeFlowMin": 56,
+    "travelMin": 51,
+    "freeFlowMin": 51,
     "delayMin": 0,
-    "avgSpeedKmh": 32.8,
+    "avgSpeedKmh": 36.2,
     "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 60,
-    "freeFlowMin": 60,
+    "travelMin": 51,
+    "freeFlowMin": 51,
     "delayMin": 0,
-    "avgSpeedKmh": 30.6,
+    "avgSpeedKmh": 35.9,
     "sections": []
   },
-  "updated": "2026-12-17T14:38:15.188Z",
-  "incidents": [
-    {
-      "type": "Traffic jam",
-      "description": "Stationary traffic",
-      "magnitude": "major",
-      "delayMin": 2,
-      "road": "NH766, SH29",
-      "fromTo": "Chundale → Chundale",
-      "where": "near Chundale junction",
-      "start": "2026-12-17T14:12:45Z",
-      "end": "2026-12-17T14:58:15Z"
-    },
-    {
-      "type": "Traffic jam",
-      "description": "Stationary traffic",
-      "magnitude": "major",
-      "delayMin": 4,
-      "road": "NH766, SH29",
-      "fromTo": "Chundale → Chundale",
-      "where": "near Chundale junction",
-      "start": "2026-12-17T14:18:15Z",
-      "end": "2026-12-17T14:58:15Z"
-    },
-    {
-      "type": "Traffic jam",
-      "description": "Queuing traffic",
-      "magnitude": "moderate",
-      "delayMin": 5,
-      "road": "NH766",
-      "fromTo": "Raheem Memorial Road → Pulapally Road",
-      "where": "near Sulthan Bathery",
-      "start": "2026-12-17T14:20:15Z",
-      "end": "2026-12-17T14:57:15Z"
-    },
-    {
-      "type": "Traffic jam",
-      "description": "Slow traffic",
-      "magnitude": "minor",
-      "delayMin": 3,
-      "road": "NH766, SH29",
-      "fromTo": "Vattoli Road → SH34 / Koyilandi Thamarassery Road",
-      "where": "near Thamarassery town",
-      "start": "2026-12-17T14:28:45Z",
-      "end": "2026-12-17T14:57:15Z"
-    }
-  ],
-  "incidentsChecked": "2026-12-17T14:38:15.227Z",
+  "updated": "2026-12-17T19:21:58.430Z",
+  "incidents": [],
+  "incidentsChecked": "2026-12-17T19:21:58.451Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -76,20 +31,20 @@
         "from": "Thamarassery",
         "to": "Vythiri",
         "lengthKm": 30.6,
-        "travelMin": 56,
-        "freeFlowMin": 56,
+        "travelMin": 51,
+        "freeFlowMin": 51,
         "delayMin": 0,
-        "avgSpeedKmh": 32.8,
+        "avgSpeedKmh": 36.2,
         "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 60,
-        "freeFlowMin": 60,
+        "travelMin": 51,
+        "freeFlowMin": 51,
         "delayMin": 0,
-        "avgSpeedKmh": 30.6,
+        "avgSpeedKmh": 35.9,
         "sections": []
       }
     },
@@ -99,20 +54,20 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 185,
-        "freeFlowMin": 185,
+        "travelMin": 164,
+        "freeFlowMin": 164,
         "delayMin": 0,
-        "avgSpeedKmh": 27.5,
+        "avgSpeedKmh": 30.9,
         "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 188,
-        "freeFlowMin": 188,
+        "travelMin": 171,
+        "freeFlowMin": 171,
         "delayMin": 0,
-        "avgSpeedKmh": 27,
+        "avgSpeedKmh": 29.7,
         "sections": []
       }
     }
