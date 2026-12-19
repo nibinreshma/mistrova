@@ -5,59 +5,25 @@
     "from": "Thamarassery",
     "to": "Vythiri",
     "lengthKm": 30.6,
-    "travelMin": 69,
-    "freeFlowMin": 69,
+    "travelMin": 57,
+    "freeFlowMin": 57,
     "delayMin": 0,
-    "avgSpeedKmh": 26.5,
+    "avgSpeedKmh": 32.2,
     "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 64,
-    "freeFlowMin": 64,
+    "travelMin": 54,
+    "freeFlowMin": 54,
     "delayMin": 0,
-    "avgSpeedKmh": 28.8,
+    "avgSpeedKmh": 33.8,
     "sections": []
   },
-  "updated": "2026-12-19T14:29:32.099Z",
-  "incidents": [
-    {
-      "type": "Traffic jam",
-      "description": "Stationary traffic",
-      "magnitude": "major",
-      "delayMin": 14,
-      "road": "NH766",
-      "fromTo": "Kalpetta → Kalpetta Road / Mysore Road",
-      "where": "near Kalpetta",
-      "start": "2026-12-19T14:09:45Z",
-      "end": "2026-12-19T15:16:45Z"
-    },
-    {
-      "type": "Traffic jam",
-      "description": "Slow traffic",
-      "magnitude": "minor",
-      "delayMin": 2,
-      "road": "NH766, SH29",
-      "fromTo": "Vattoli Road → Koyilandi Thamarassery Road",
-      "where": "near Thamarassery town",
-      "start": "2026-12-19T14:22:45Z",
-      "end": "2026-12-19T14:48:45Z"
-    },
-    {
-      "type": "Traffic jam",
-      "description": "Slow traffic",
-      "magnitude": "minor",
-      "delayMin": 2,
-      "road": "",
-      "fromTo": "Gudalai Road → NH766",
-      "where": "near Kalpetta",
-      "start": "2026-12-19T14:26:15Z",
-      "end": "2026-12-19T14:48:45Z"
-    }
-  ],
-  "incidentsChecked": "2026-12-19T14:29:32.129Z",
+  "updated": "2026-12-19T18:43:39.848Z",
+  "incidents": [],
+  "incidentsChecked": "2026-12-19T18:43:39.868Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -65,20 +31,20 @@
         "from": "Thamarassery",
         "to": "Vythiri",
         "lengthKm": 30.6,
-        "travelMin": 69,
-        "freeFlowMin": 69,
+        "travelMin": 57,
+        "freeFlowMin": 57,
         "delayMin": 0,
-        "avgSpeedKmh": 26.5,
+        "avgSpeedKmh": 32.2,
         "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 64,
-        "freeFlowMin": 64,
+        "travelMin": 54,
+        "freeFlowMin": 54,
         "delayMin": 0,
-        "avgSpeedKmh": 28.8,
+        "avgSpeedKmh": 33.8,
         "sections": []
       }
     },
@@ -88,20 +54,20 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 201,
-        "freeFlowMin": 201,
+        "travelMin": 178,
+        "freeFlowMin": 178,
         "delayMin": 0,
-        "avgSpeedKmh": 25.2,
+        "avgSpeedKmh": 28.4,
         "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 195,
-        "freeFlowMin": 195,
+        "travelMin": 185,
+        "freeFlowMin": 185,
         "delayMin": 0,
-        "avgSpeedKmh": 26,
+        "avgSpeedKmh": 27.4,
         "sections": []
       }
     }
