@@ -4,48 +4,113 @@
   "ascent": {
     "from": "Thamarassery",
     "to": "Vythiri",
-    "lengthKm": 30.6,
-    "travelMin": 62,
-    "freeFlowMin": 62,
+    "lengthKm": 29.9,
+    "travelMin": 74,
+    "freeFlowMin": 74,
     "delayMin": 0,
-    "avgSpeedKmh": 29.4,
+    "avgSpeedKmh": 24.2,
     "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
-    "lengthKm": 30.6,
-    "travelMin": 56,
-    "freeFlowMin": 56,
-    "delayMin": 0,
-    "avgSpeedKmh": 32.7,
-    "sections": []
+    "lengthKm": 30.8,
+    "travelMin": 71,
+    "freeFlowMin": 70,
+    "delayMin": 1,
+    "avgSpeedKmh": 26.2,
+    "sections": [
+      {
+        "from": 0.014,
+        "to": 0.016,
+        "kind": "JAM",
+        "magnitude": "major",
+        "delayMin": 1,
+        "speedKmh": 4,
+        "where": "near Vythiri town"
+      }
+    ]
   },
-  "updated": "2026-12-20T05:00:16.983Z",
-  "incidents": [],
-  "incidentsChecked": "2026-12-20T05:00:16.997Z",
+  "updated": "2026-12-20T10:43:34.907Z",
+  "incidents": [
+    {
+      "type": "Traffic jam",
+      "description": "Stationary traffic",
+      "magnitude": "major",
+      "delayMin": 3,
+      "road": "NH766, SH29",
+      "fromTo": "Koduvalli Road / Pozhuthana Road → Lake Road",
+      "where": "near Vythiri town",
+      "start": "2026-12-20T10:32:15Z",
+      "end": "2026-12-20T11:02:45Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Stationary traffic",
+      "magnitude": "major",
+      "delayMin": 13,
+      "road": "NH766, SH29",
+      "fromTo": "Lake Road → Lake Road",
+      "where": "near Vythiri town",
+      "start": "2026-12-20T10:34:15Z",
+      "end": "2026-12-20T11:15:45Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Slow traffic",
+      "magnitude": "minor",
+      "delayMin": 5,
+      "road": "NH766, SH29",
+      "fromTo": "Kunnathidavaka → Lake Road",
+      "where": "near Lakkidi viewpoint",
+      "start": "2026-12-20T10:24:45Z",
+      "end": "2026-12-20T11:03:45Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Slow traffic",
+      "magnitude": "minor",
+      "delayMin": 2,
+      "road": "NH766",
+      "fromTo": "Kakkavayal Vazhavatta Road → Krishnagiri",
+      "where": "near Meenangadi",
+      "start": "2026-12-20T10:37:15Z",
+      "end": "2026-12-20T11:02:45Z"
+    }
+  ],
+  "incidentsChecked": "2026-12-20T10:43:34.958Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
       "ascent": {
         "from": "Thamarassery",
         "to": "Vythiri",
-        "lengthKm": 30.6,
-        "travelMin": 62,
-        "freeFlowMin": 62,
+        "lengthKm": 29.9,
+        "travelMin": 74,
+        "freeFlowMin": 74,
         "delayMin": 0,
-        "avgSpeedKmh": 29.4,
+        "avgSpeedKmh": 24.2,
         "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
-        "lengthKm": 30.6,
-        "travelMin": 56,
-        "freeFlowMin": 56,
-        "delayMin": 0,
-        "avgSpeedKmh": 32.7,
-        "sections": []
+        "lengthKm": 30.8,
+        "travelMin": 71,
+        "freeFlowMin": 70,
+        "delayMin": 1,
+        "avgSpeedKmh": 26.2,
+        "sections": [
+          {
+            "from": 0.014,
+            "to": 0.016,
+            "kind": "JAM",
+            "magnitude": "major",
+            "delayMin": 1,
+            "speedKmh": 4,
+            "where": "near Vythiri town"
+          }
+        ]
       }
     },
     "traverse": {
@@ -53,21 +118,21 @@
       "ascent": {
         "from": "Thamarassery",
         "to": "Muthanga",
-        "lengthKm": 84.5,
-        "travelMin": 193,
-        "freeFlowMin": 193,
+        "lengthKm": 83.9,
+        "travelMin": 211,
+        "freeFlowMin": 211,
         "delayMin": 0,
-        "avgSpeedKmh": 26.3,
+        "avgSpeedKmh": 23.8,
         "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 193,
-        "freeFlowMin": 193,
+        "travelMin": 226,
+        "freeFlowMin": 226,
         "delayMin": 0,
-        "avgSpeedKmh": 26.2,
+        "avgSpeedKmh": 22.5,
         "sections": []
       }
     }
