@@ -5,37 +5,44 @@
     "from": "Thamarassery",
     "to": "Vythiri",
     "lengthKm": 30.6,
-    "travelMin": 56,
-    "freeFlowMin": 56,
-    "delayMin": 0,
-    "avgSpeedKmh": 32.9,
-    "sections": []
+    "travelMin": 74,
+    "freeFlowMin": 58,
+    "delayMin": 15,
+    "avgSpeedKmh": 24.9,
+    "sections": [
+      {
+        "from": 0.634,
+        "to": 0.641,
+        "kind": "JAM",
+        "magnitude": "major",
+        "delayMin": 5,
+        "speedKmh": 2,
+        "where": "near Lakkidi viewpoint"
+      },
+      {
+        "from": 0.645,
+        "to": 0.667,
+        "kind": "JAM",
+        "magnitude": "major",
+        "delayMin": 10,
+        "speedKmh": 3,
+        "where": "near Lakkidi viewpoint"
+      }
+    ]
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 57,
-    "freeFlowMin": 57,
+    "travelMin": 51,
+    "freeFlowMin": 51,
     "delayMin": 0,
-    "avgSpeedKmh": 32.4,
+    "avgSpeedKmh": 35.8,
     "sections": []
   },
-  "updated": "2026-12-21T08:54:38.042Z",
-  "incidents": [
-    {
-      "type": "Traffic jam",
-      "description": "Stationary traffic",
-      "magnitude": "major",
-      "delayMin": 5,
-      "road": "NH766",
-      "fromTo": "Raheem Memorial Road → Noolpuzha S Bathery Road",
-      "where": "near Sulthan Bathery",
-      "start": "2026-12-21T08:17:15Z",
-      "end": "2026-12-21T09:13:45Z"
-    }
-  ],
-  "incidentsChecked": "2026-12-21T08:54:38.054Z",
+  "updated": "2026-12-21T18:39:58.269Z",
+  "incidents": [],
+  "incidentsChecked": "2026-12-21T18:39:58.315Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -43,20 +50,39 @@
         "from": "Thamarassery",
         "to": "Vythiri",
         "lengthKm": 30.6,
-        "travelMin": 56,
-        "freeFlowMin": 56,
-        "delayMin": 0,
-        "avgSpeedKmh": 32.9,
-        "sections": []
+        "travelMin": 74,
+        "freeFlowMin": 58,
+        "delayMin": 15,
+        "avgSpeedKmh": 24.9,
+        "sections": [
+          {
+            "from": 0.634,
+            "to": 0.641,
+            "kind": "JAM",
+            "magnitude": "major",
+            "delayMin": 5,
+            "speedKmh": 2,
+            "where": "near Lakkidi viewpoint"
+          },
+          {
+            "from": 0.645,
+            "to": 0.667,
+            "kind": "JAM",
+            "magnitude": "major",
+            "delayMin": 10,
+            "speedKmh": 3,
+            "where": "near Lakkidi viewpoint"
+          }
+        ]
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 57,
-        "freeFlowMin": 57,
+        "travelMin": 51,
+        "freeFlowMin": 51,
         "delayMin": 0,
-        "avgSpeedKmh": 32.4,
+        "avgSpeedKmh": 35.8,
         "sections": []
       }
     },
@@ -66,20 +92,39 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 191,
-        "freeFlowMin": 191,
-        "delayMin": 0,
-        "avgSpeedKmh": 26.6,
-        "sections": []
+        "travelMin": 194,
+        "freeFlowMin": 179,
+        "delayMin": 15,
+        "avgSpeedKmh": 26.2,
+        "sections": [
+          {
+            "from": 0.229,
+            "to": 0.232,
+            "kind": "JAM",
+            "magnitude": "major",
+            "delayMin": 5,
+            "speedKmh": 2,
+            "where": "near Lakkidi viewpoint"
+          },
+          {
+            "from": 0.234,
+            "to": 0.241,
+            "kind": "JAM",
+            "magnitude": "major",
+            "delayMin": 10,
+            "speedKmh": 3,
+            "where": "near Lakkidi viewpoint"
+          }
+        ]
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 197,
-        "freeFlowMin": 197,
+        "travelMin": 183,
+        "freeFlowMin": 183,
         "delayMin": 0,
-        "avgSpeedKmh": 25.7,
+        "avgSpeedKmh": 27.7,
         "sections": []
       }
     }
