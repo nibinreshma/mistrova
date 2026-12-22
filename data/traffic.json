@@ -5,69 +5,37 @@
     "from": "Thamarassery",
     "to": "Vythiri",
     "lengthKm": 30.6,
-    "travelMin": 58,
-    "freeFlowMin": 58,
+    "travelMin": 60,
+    "freeFlowMin": 60,
     "delayMin": 0,
-    "avgSpeedKmh": 31.5,
-    "sections": [
-      {
-        "from": 0.003,
-        "to": 0.006,
-        "kind": "JAM",
-        "magnitude": "minor",
-        "delayMin": 0,
-        "speedKmh": 12,
-        "where": "near Thamarassery town"
-      }
-    ]
+    "avgSpeedKmh": 30.3,
+    "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 55,
-    "freeFlowMin": 55,
+    "travelMin": 57,
+    "freeFlowMin": 57,
     "delayMin": 0,
-    "avgSpeedKmh": 33,
+    "avgSpeedKmh": 32.1,
     "sections": []
   },
-  "updated": "2026-12-22T07:33:25.993Z",
+  "updated": "2026-12-22T15:19:14.349Z",
   "incidents": [
-    {
-      "type": "Traffic jam",
-      "description": "Stationary traffic",
-      "magnitude": "major",
-      "delayMin": 5,
-      "road": "NH766",
-      "fromTo": "Raheem Memorial Road → Noolpuzha S Bathery Road",
-      "where": "near Sulthan Bathery",
-      "start": "2026-12-22T07:09:45Z",
-      "end": "2026-12-22T07:53:15Z"
-    },
     {
       "type": "Traffic jam",
       "description": "Queuing traffic",
       "magnitude": "moderate",
-      "delayMin": 2,
-      "road": "NH766, SH29",
-      "fromTo": "Vattoli Road → SH34 / Koyilandi Thamarassery Road",
-      "where": "near Thamarassery town",
-      "start": "2026-12-22T07:19:15Z",
-      "end": "2026-12-22T07:52:15Z"
-    },
-    {
-      "type": "Traffic jam",
-      "description": "Slow traffic",
-      "magnitude": "minor",
-      "delayMin": 2,
-      "road": "NH766, SH29",
-      "fromTo": "SH34 / Koyilandi Thamarassery Road → Vattoli Road",
-      "where": "near Thamarassery town",
-      "start": "2026-12-22T06:51:45Z",
-      "end": "2026-12-22T07:52:15Z"
+      "delayMin": 8,
+      "road": "NH766",
+      "fromTo": "Beenachi Panamaram Road → Pulapally Road",
+      "where": "near Sulthan Bathery",
+      "start": "2026-12-22T14:57:15Z",
+      "end": "2026-12-22T15:44:15Z"
     }
   ],
-  "incidentsChecked": "2026-12-22T07:33:26.006Z",
+  "incidentsChecked": "2026-12-22T15:19:14.408Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -75,30 +43,20 @@
         "from": "Thamarassery",
         "to": "Vythiri",
         "lengthKm": 30.6,
-        "travelMin": 58,
-        "freeFlowMin": 58,
+        "travelMin": 60,
+        "freeFlowMin": 60,
         "delayMin": 0,
-        "avgSpeedKmh": 31.5,
-        "sections": [
-          {
-            "from": 0.003,
-            "to": 0.006,
-            "kind": "JAM",
-            "magnitude": "minor",
-            "delayMin": 0,
-            "speedKmh": 12,
-            "where": "near Thamarassery town"
-          }
-        ]
+        "avgSpeedKmh": 30.3,
+        "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 55,
-        "freeFlowMin": 55,
+        "travelMin": 57,
+        "freeFlowMin": 57,
         "delayMin": 0,
-        "avgSpeedKmh": 33,
+        "avgSpeedKmh": 32.1,
         "sections": []
       }
     },
@@ -108,30 +66,20 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 191,
-        "freeFlowMin": 191,
+        "travelMin": 183,
+        "freeFlowMin": 183,
         "delayMin": 0,
-        "avgSpeedKmh": 26.6,
-        "sections": [
-          {
-            "from": 0.001,
-            "to": 0.002,
-            "kind": "JAM",
-            "magnitude": "minor",
-            "delayMin": 0,
-            "speedKmh": 12,
-            "where": "near Thamarassery town"
-          }
-        ]
+        "avgSpeedKmh": 27.6,
+        "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 193,
-        "freeFlowMin": 193,
+        "travelMin": 185,
+        "freeFlowMin": 185,
         "delayMin": 0,
-        "avgSpeedKmh": 26.3,
+        "avgSpeedKmh": 27.5,
         "sections": []
       }
     }
