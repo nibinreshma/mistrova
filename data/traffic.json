@@ -4,34 +4,24 @@
   "ascent": {
     "from": "Thamarassery",
     "to": "Vythiri",
-    "lengthKm": 30.8,
-    "travelMin": 63,
-    "freeFlowMin": 63,
+    "lengthKm": 30.6,
+    "travelMin": 50,
+    "freeFlowMin": 50,
     "delayMin": 0,
-    "avgSpeedKmh": 29.2,
+    "avgSpeedKmh": 36.4,
     "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 62,
-    "freeFlowMin": 60,
-    "delayMin": 2,
-    "avgSpeedKmh": 29.6,
-    "sections": [
-      {
-        "from": 0.351,
-        "to": 0.38,
-        "kind": "JAM",
-        "magnitude": "minor",
-        "delayMin": 2,
-        "speedKmh": 7,
-        "where": "near Lakkidi viewpoint"
-      }
-    ]
+    "travelMin": 48,
+    "freeFlowMin": 48,
+    "delayMin": 0,
+    "avgSpeedKmh": 38.4,
+    "sections": []
   },
-  "updated": "2026-12-23T15:03:47.447Z",
+  "updated": "2026-12-23T20:42:05.267Z",
   "incidents": [
     {
       "type": "Traffic jam",
@@ -67,39 +57,29 @@
       "end": "2026-12-23T08:01:15Z"
     }
   ],
-  "incidentsChecked": "2026-12-23T15:03:47.501Z",
+  "incidentsChecked": "2026-12-23T20:42:05.310Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
       "ascent": {
         "from": "Thamarassery",
         "to": "Vythiri",
-        "lengthKm": 30.8,
-        "travelMin": 63,
-        "freeFlowMin": 63,
+        "lengthKm": 30.6,
+        "travelMin": 50,
+        "freeFlowMin": 50,
         "delayMin": 0,
-        "avgSpeedKmh": 29.2,
+        "avgSpeedKmh": 36.4,
         "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 62,
-        "freeFlowMin": 60,
-        "delayMin": 2,
-        "avgSpeedKmh": 29.6,
-        "sections": [
-          {
-            "from": 0.351,
-            "to": 0.38,
-            "kind": "JAM",
-            "magnitude": "minor",
-            "delayMin": 2,
-            "speedKmh": 7,
-            "where": "near Lakkidi viewpoint"
-          }
-        ]
+        "travelMin": 48,
+        "freeFlowMin": 48,
+        "delayMin": 0,
+        "avgSpeedKmh": 38.4,
+        "sections": []
       }
     },
     "traverse": {
@@ -107,21 +87,21 @@
       "ascent": {
         "from": "Thamarassery",
         "to": "Muthanga",
-        "lengthKm": 84.8,
-        "travelMin": 188,
-        "freeFlowMin": 188,
+        "lengthKm": 84.5,
+        "travelMin": 163,
+        "freeFlowMin": 163,
         "delayMin": 0,
-        "avgSpeedKmh": 27,
+        "avgSpeedKmh": 31.2,
         "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 187,
-        "freeFlowMin": 187,
+        "travelMin": 170,
+        "freeFlowMin": 170,
         "delayMin": 0,
-        "avgSpeedKmh": 27.1,
+        "avgSpeedKmh": 29.8,
         "sections": []
       }
     }
