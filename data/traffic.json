@@ -4,47 +4,112 @@
   "ascent": {
     "from": "Thamarassery",
     "to": "Vythiri",
-    "lengthKm": 30.6,
-    "travelMin": 51,
-    "freeFlowMin": 51,
+    "lengthKm": 30.8,
+    "travelMin": 60,
+    "freeFlowMin": 60,
     "delayMin": 0,
-    "avgSpeedKmh": 35.6,
-    "sections": []
+    "avgSpeedKmh": 30.7,
+    "sections": [
+      {
+        "from": 0.003,
+        "to": 0.003,
+        "kind": "JAM",
+        "magnitude": "minor",
+        "delayMin": 0,
+        "speedKmh": 12,
+        "where": "near Thamarassery town"
+      }
+    ]
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 48,
-    "freeFlowMin": 48,
+    "travelMin": 56,
+    "freeFlowMin": 56,
     "delayMin": 0,
-    "avgSpeedKmh": 38.5,
+    "avgSpeedKmh": 32.8,
     "sections": []
   },
-  "updated": "2026-12-23T01:13:46.961Z",
-  "incidents": [],
-  "incidentsChecked": "2026-12-23T01:13:46.980Z",
+  "updated": "2026-12-23T07:19:50.252Z",
+  "incidents": [
+    {
+      "type": "Traffic jam",
+      "description": "Stationary traffic",
+      "magnitude": "major",
+      "delayMin": 4,
+      "road": "NH766",
+      "fromTo": "CHO Road → Bypass Road",
+      "where": "near Kalpetta",
+      "start": "2026-12-23T06:18:15Z",
+      "end": "2026-12-23T07:38:45Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Stationary traffic",
+      "magnitude": "major",
+      "delayMin": 24,
+      "road": "NH766",
+      "fromTo": "Poomala Road → Kuppadi",
+      "where": "near Sulthan Bathery",
+      "start": "2026-12-23T06:58:15Z",
+      "end": "2026-12-23T08:32:45Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Queuing traffic",
+      "magnitude": "moderate",
+      "delayMin": 2,
+      "road": "NH766, SH29",
+      "fromTo": "SH34 / Koyilandi Thamarassery Road → Vattoli Road",
+      "where": "near Thamarassery town",
+      "start": "2026-12-23T06:00:45Z",
+      "end": "2026-12-23T07:38:45Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Queuing traffic",
+      "magnitude": "moderate",
+      "delayMin": 6,
+      "road": "NH766, SH29",
+      "fromTo": "Vattoli Road → SH34 / Koyilandi Thamarassery Road",
+      "where": "near Thamarassery town",
+      "start": "2026-12-23T06:36:45Z",
+      "end": "2026-12-23T07:43:45Z"
+    }
+  ],
+  "incidentsChecked": "2026-12-23T07:19:50.267Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
       "ascent": {
         "from": "Thamarassery",
         "to": "Vythiri",
-        "lengthKm": 30.6,
-        "travelMin": 51,
-        "freeFlowMin": 51,
+        "lengthKm": 30.8,
+        "travelMin": 60,
+        "freeFlowMin": 60,
         "delayMin": 0,
-        "avgSpeedKmh": 35.6,
-        "sections": []
+        "avgSpeedKmh": 30.7,
+        "sections": [
+          {
+            "from": 0.003,
+            "to": 0.003,
+            "kind": "JAM",
+            "magnitude": "minor",
+            "delayMin": 0,
+            "speedKmh": 12,
+            "where": "near Thamarassery town"
+          }
+        ]
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 48,
-        "freeFlowMin": 48,
+        "travelMin": 56,
+        "freeFlowMin": 56,
         "delayMin": 0,
-        "avgSpeedKmh": 38.5,
+        "avgSpeedKmh": 32.8,
         "sections": []
       }
     },
@@ -53,21 +118,31 @@
       "ascent": {
         "from": "Thamarassery",
         "to": "Muthanga",
-        "lengthKm": 84.5,
-        "travelMin": 173,
-        "freeFlowMin": 173,
+        "lengthKm": 84.8,
+        "travelMin": 193,
+        "freeFlowMin": 193,
         "delayMin": 0,
-        "avgSpeedKmh": 29.3,
-        "sections": []
+        "avgSpeedKmh": 26.4,
+        "sections": [
+          {
+            "from": 0.001,
+            "to": 0.001,
+            "kind": "JAM",
+            "magnitude": "minor",
+            "delayMin": 0,
+            "speedKmh": 12,
+            "where": "near Thamarassery town"
+          }
+        ]
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 182,
-        "freeFlowMin": 182,
+        "travelMin": 193,
+        "freeFlowMin": 193,
         "delayMin": 0,
-        "avgSpeedKmh": 27.9,
+        "avgSpeedKmh": 26.2,
         "sections": []
       }
     }
