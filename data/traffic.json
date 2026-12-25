@@ -5,54 +5,86 @@
     "from": "Thamarassery",
     "to": "Vythiri",
     "lengthKm": 30.6,
-    "travelMin": 71,
-    "freeFlowMin": 61,
-    "delayMin": 9,
-    "avgSpeedKmh": 25.9,
-    "sections": [
-      {
-        "from": 0.588,
-        "to": 0.614,
-        "kind": "JAM",
-        "magnitude": "moderate",
-        "delayMin": 9,
-        "speedKmh": 4,
-        "where": "near Lakkidi viewpoint"
-      }
-    ]
+    "travelMin": 58,
+    "freeFlowMin": 58,
+    "delayMin": 0,
+    "avgSpeedKmh": 31.6,
+    "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 55,
-    "freeFlowMin": 55,
-    "delayMin": 0,
-    "avgSpeedKmh": 33.6,
+    "travelMin": 63,
+    "freeFlowMin": 57,
+    "delayMin": 6,
+    "avgSpeedKmh": 29,
     "sections": [
       {
-        "from": 0.015,
-        "to": 0.015,
+        "from": 0.326,
+        "to": 0.348,
         "kind": "JAM",
         "magnitude": "minor",
-        "delayMin": 0,
-        "speedKmh": 17,
-        "where": "near Vythiri town"
+        "delayMin": 4,
+        "speedKmh": 6,
+        "where": "near Lakkidi viewpoint"
+      },
+      {
+        "from": 0.359,
+        "to": 0.387,
+        "kind": "JAM",
+        "magnitude": "minor",
+        "delayMin": 2,
+        "speedKmh": 6,
+        "where": "near Lakkidi viewpoint"
       }
     ]
   },
-  "updated": "2026-12-25T07:00:15.856Z",
+  "updated": "2026-12-25T14:46:39.782Z",
   "incidents": [
+    {
+      "type": "Traffic jam",
+      "description": "Stationary traffic",
+      "magnitude": "major",
+      "delayMin": 3,
+      "road": "",
+      "fromTo": "Kalpetta Road / Main Road → Gudalai Road",
+      "where": "near Kalpetta",
+      "start": "2026-12-25T14:40:15Z",
+      "end": "2026-12-25T15:05:15Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Stationary traffic",
+      "magnitude": "major",
+      "delayMin": 5,
+      "road": "NH766",
+      "fromTo": "Raheem Memorial Road → Beenachi Panamaram Road",
+      "where": "near Sulthan Bathery",
+      "start": "2026-12-25T13:52:45Z",
+      "end": "2026-12-25T15:08:15Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Queuing traffic",
+      "magnitude": "moderate",
+      "delayMin": 5,
+      "road": "NH766",
+      "fromTo": "Raheem Memorial Road → Pulapally Road",
+      "where": "near Sulthan Bathery",
+      "start": "2026-12-25T14:23:45Z",
+      "end": "2026-12-25T15:06:15Z"
+    },
     {
       "type": "Traffic jam",
       "description": "Queuing traffic",
       "magnitude": "moderate",
       "delayMin": 6,
-      "road": "NH766",
-      "fromTo": "Kuppadi → Chulliyode Road",
-      "where": "near Sulthan Bathery",
-      "start": "2026-12-25T05:37:45Z",
-      "end": "2026-12-25T07:26:15Z"
+      "road": "NH181",
+      "fromTo": "Mangooli Road → Calicut Road / Old Court Road",
+      "where": "at 11.512, 76.495",
+      "start": "2026-12-25T14:04:45Z",
+      "end": "2026-12-25T15:11:45Z"
     },
     {
       "type": "Traffic jam",
@@ -60,13 +92,24 @@
       "magnitude": "minor",
       "delayMin": 2,
       "road": "NH766, SH29",
-      "fromTo": "Chundale → Lake Road",
-      "where": "near Vythiri town",
-      "start": "2026-12-25T06:51:45Z",
-      "end": "2026-12-25T07:19:15Z"
+      "fromTo": "Wayanad Road → Engapuzha Kakavayal Road",
+      "where": "near Churam hairpin bends",
+      "start": "2026-12-25T14:38:15Z",
+      "end": "2026-12-25T15:05:15Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Slow traffic",
+      "magnitude": "minor",
+      "delayMin": 5,
+      "road": "NH766, SH29",
+      "fromTo": "Puthuppadi → Puthuppadi",
+      "where": "near Lakkidi viewpoint",
+      "start": "2026-12-25T14:33:45Z",
+      "end": "2026-12-25T15:10:15Z"
     }
   ],
-  "incidentsChecked": "2026-12-25T07:00:15.894Z",
+  "incidentsChecked": "2026-12-25T14:46:39.797Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -74,39 +117,38 @@
         "from": "Thamarassery",
         "to": "Vythiri",
         "lengthKm": 30.6,
-        "travelMin": 71,
-        "freeFlowMin": 61,
-        "delayMin": 9,
-        "avgSpeedKmh": 25.9,
-        "sections": [
-          {
-            "from": 0.588,
-            "to": 0.614,
-            "kind": "JAM",
-            "magnitude": "moderate",
-            "delayMin": 9,
-            "speedKmh": 4,
-            "where": "near Lakkidi viewpoint"
-          }
-        ]
+        "travelMin": 58,
+        "freeFlowMin": 58,
+        "delayMin": 0,
+        "avgSpeedKmh": 31.6,
+        "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 55,
-        "freeFlowMin": 55,
-        "delayMin": 0,
-        "avgSpeedKmh": 33.6,
+        "travelMin": 63,
+        "freeFlowMin": 57,
+        "delayMin": 6,
+        "avgSpeedKmh": 29,
         "sections": [
           {
-            "from": 0.015,
-            "to": 0.015,
+            "from": 0.326,
+            "to": 0.348,
             "kind": "JAM",
             "magnitude": "minor",
-            "delayMin": 0,
-            "speedKmh": 17,
-            "where": "near Vythiri town"
+            "delayMin": 4,
+            "speedKmh": 6,
+            "where": "near Lakkidi viewpoint"
+          },
+          {
+            "from": 0.359,
+            "to": 0.387,
+            "kind": "JAM",
+            "magnitude": "minor",
+            "delayMin": 2,
+            "speedKmh": 6,
+            "where": "near Lakkidi viewpoint"
           }
         ]
       }
@@ -117,21 +159,11 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 194,
-        "freeFlowMin": 184,
-        "delayMin": 9,
-        "avgSpeedKmh": 26.2,
-        "sections": [
-          {
-            "from": 0.213,
-            "to": 0.222,
-            "kind": "JAM",
-            "magnitude": "moderate",
-            "delayMin": 9,
-            "speedKmh": 4,
-            "where": "near Lakkidi viewpoint"
-          }
-        ]
+        "travelMin": 182,
+        "freeFlowMin": 182,
+        "delayMin": 0,
+        "avgSpeedKmh": 27.9,
+        "sections": []
       },
       "descent": {
         "from": "Muthanga",
