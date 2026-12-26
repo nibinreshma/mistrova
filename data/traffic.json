@@ -5,130 +5,80 @@
     "from": "Thamarassery",
     "to": "Vythiri",
     "lengthKm": 30.6,
-    "travelMin": 86,
-    "freeFlowMin": 63,
-    "delayMin": 23,
-    "avgSpeedKmh": 21.4,
-    "sections": [
-      {
-        "from": 0.003,
-        "to": 0.003,
-        "kind": "JAM",
-        "magnitude": "moderate",
-        "delayMin": 0,
-        "speedKmh": 6,
-        "where": "near Thamarassery town"
-      },
-      {
-        "from": 0.277,
-        "to": 0.295,
-        "kind": "JAM",
-        "magnitude": "minor",
-        "delayMin": 2,
-        "speedKmh": 11,
-        "where": "near Adivaram (Churam foot)"
-      },
-      {
-        "from": 0.835,
-        "to": 0.914,
-        "kind": "JAM",
-        "magnitude": "major",
-        "delayMin": 21,
-        "speedKmh": 6,
-        "where": "near Lakkidi viewpoint"
-      }
-    ]
+    "travelMin": 65,
+    "freeFlowMin": 65,
+    "delayMin": 0,
+    "avgSpeedKmh": 28.4,
+    "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 63,
-    "freeFlowMin": 59,
-    "delayMin": 4,
-    "avgSpeedKmh": 29,
+    "travelMin": 64,
+    "freeFlowMin": 62,
+    "delayMin": 2,
+    "avgSpeedKmh": 28.8,
     "sections": [
       {
-        "from": 0.1,
-        "to": 0.16,
+        "from": 0.015,
+        "to": 0.02,
         "kind": "JAM",
-        "magnitude": "minor",
-        "delayMin": 4,
-        "speedKmh": 16,
-        "where": "near Lakkidi viewpoint"
+        "magnitude": "major",
+        "delayMin": 2,
+        "speedKmh": 5,
+        "where": "near Vythiri town"
       }
     ]
   },
-  "updated": "2026-12-26T06:28:11.152Z",
+  "updated": "2026-12-26T13:38:21.896Z",
   "incidents": [
     {
       "type": "Traffic jam",
       "description": "Stationary traffic",
       "magnitude": "major",
-      "delayMin": 4,
+      "delayMin": 17,
       "road": "NH766, SH29",
-      "fromTo": "Vattoli Road → Kovilakam Road",
-      "where": "near Thamarassery town",
-      "start": "2026-12-26T06:15:45Z",
-      "end": "2026-12-26T06:47:15Z"
+      "fromTo": "Chundale South Factory Road → Charitty Road",
+      "where": "near Vythiri town",
+      "start": "2026-12-26T13:17:45Z",
+      "end": "2026-12-26T14:44:15Z"
     },
     {
       "type": "Traffic jam",
       "description": "Stationary traffic",
       "magnitude": "major",
+      "delayMin": 11,
+      "road": "NH766, SH29",
+      "fromTo": "Chundale → Kozhikode Mysore Road / Pozhuthana Road",
+      "where": "near Chundale junction",
+      "start": "2026-12-26T13:08:45Z",
+      "end": "2026-12-26T14:13:15Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Stationary traffic",
+      "magnitude": "major",
+      "delayMin": 4,
+      "road": "NH766",
+      "fromTo": "CHO Road → Bypass Road",
+      "where": "near Kalpetta",
+      "start": "2026-12-26T13:17:45Z",
+      "end": "2026-12-26T13:58:15Z"
+    },
+    {
+      "type": "Traffic jam",
+      "description": "Queuing traffic",
+      "magnitude": "moderate",
       "delayMin": 8,
-      "road": "NH766, SH29",
-      "fromTo": "Charitty Road → Koduvalli Road / Pozhuthana Road",
-      "where": "near Vythiri town",
-      "start": "2026-12-26T06:19:15Z",
-      "end": "2026-12-26T06:58:15Z"
-    },
-    {
-      "type": "Traffic jam",
-      "description": "Queuing traffic",
-      "magnitude": "moderate",
-      "delayMin": 7,
-      "road": "NH766, SH29",
-      "fromTo": "Koyilandi Thamarassery Road → Vattoli Road",
-      "where": "near Thamarassery town",
-      "start": "2026-12-26T06:10:15Z",
-      "end": "2026-12-26T06:53:15Z"
-    },
-    {
-      "type": "Traffic jam",
-      "description": "Queuing traffic",
-      "magnitude": "moderate",
-      "delayMin": 5,
-      "road": "NH181",
-      "fromTo": "Mount Pleasant Road → Devarshola Road",
-      "where": "at 11.499, 76.494",
-      "start": "2026-12-26T06:10:15Z",
-      "end": "2026-12-26T06:48:15Z"
-    },
-    {
-      "type": "Traffic jam",
-      "description": "Slow traffic",
-      "magnitude": "minor",
-      "delayMin": 2,
-      "road": "NH766, SH29",
-      "fromTo": "Puthuppadi → SH59",
-      "where": "near Adivaram (Churam foot)",
-      "start": "2026-12-26T06:07:15Z",
-      "end": "2026-12-26T06:47:15Z"
-    },
-    {
-      "type": "Traffic jam",
-      "description": "Slow traffic",
-      "magnitude": "minor",
-      "delayMin": 2,
-      "road": "NH766, SH29",
-      "fromTo": "SH59 → Puthuppadi",
-      "where": "near Adivaram (Churam foot)",
-      "start": "2026-12-26T06:27:15Z",
-      "end": "2026-12-26T06:47:15Z"
+      "road": "NH766",
+      "fromTo": "Kalpetta → Bypass Road",
+      "where": "near Kalpetta",
+      "start": "2026-12-26T13:21:15Z",
+      "end": "2026-12-26T14:06:15Z"
     }
   ],
-  "incidentsChecked": "2026-12-26T06:28:11.169Z",
+  "incidentsChecked": "2026-12-26T13:38:21.913Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -136,57 +86,29 @@
         "from": "Thamarassery",
         "to": "Vythiri",
         "lengthKm": 30.6,
-        "travelMin": 86,
-        "freeFlowMin": 63,
-        "delayMin": 23,
-        "avgSpeedKmh": 21.4,
-        "sections": [
-          {
-            "from": 0.003,
-            "to": 0.003,
-            "kind": "JAM",
-            "magnitude": "moderate",
-            "delayMin": 0,
-            "speedKmh": 6,
-            "where": "near Thamarassery town"
-          },
-          {
-            "from": 0.277,
-            "to": 0.295,
-            "kind": "JAM",
-            "magnitude": "minor",
-            "delayMin": 2,
-            "speedKmh": 11,
-            "where": "near Adivaram (Churam foot)"
-          },
-          {
-            "from": 0.835,
-            "to": 0.914,
-            "kind": "JAM",
-            "magnitude": "major",
-            "delayMin": 21,
-            "speedKmh": 6,
-            "where": "near Lakkidi viewpoint"
-          }
-        ]
+        "travelMin": 65,
+        "freeFlowMin": 65,
+        "delayMin": 0,
+        "avgSpeedKmh": 28.4,
+        "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 63,
-        "freeFlowMin": 59,
-        "delayMin": 4,
-        "avgSpeedKmh": 29,
+        "travelMin": 64,
+        "freeFlowMin": 62,
+        "delayMin": 2,
+        "avgSpeedKmh": 28.8,
         "sections": [
           {
-            "from": 0.1,
-            "to": 0.16,
+            "from": 0.015,
+            "to": 0.02,
             "kind": "JAM",
-            "magnitude": "minor",
-            "delayMin": 4,
-            "speedKmh": 16,
-            "where": "near Lakkidi viewpoint"
+            "magnitude": "major",
+            "delayMin": 2,
+            "speedKmh": 5,
+            "where": "near Vythiri town"
           }
         ]
       }
@@ -197,48 +119,20 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 221,
-        "freeFlowMin": 198,
-        "delayMin": 23,
-        "avgSpeedKmh": 23,
-        "sections": [
-          {
-            "from": 0.001,
-            "to": 0.001,
-            "kind": "JAM",
-            "magnitude": "moderate",
-            "delayMin": 0,
-            "speedKmh": 6,
-            "where": "near Thamarassery town"
-          },
-          {
-            "from": 0.1,
-            "to": 0.107,
-            "kind": "JAM",
-            "magnitude": "minor",
-            "delayMin": 2,
-            "speedKmh": 11,
-            "where": "near Adivaram (Churam foot)"
-          },
-          {
-            "from": 0.302,
-            "to": 0.331,
-            "kind": "JAM",
-            "magnitude": "major",
-            "delayMin": 21,
-            "speedKmh": 6,
-            "where": "near Lakkidi viewpoint"
-          }
-        ]
+        "travelMin": 199,
+        "freeFlowMin": 199,
+        "delayMin": 0,
+        "avgSpeedKmh": 25.5,
+        "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 200,
-        "freeFlowMin": 200,
+        "travelMin": 196,
+        "freeFlowMin": 196,
         "delayMin": 0,
-        "avgSpeedKmh": 25.3,
+        "avgSpeedKmh": 25.9,
         "sections": []
       }
     }
