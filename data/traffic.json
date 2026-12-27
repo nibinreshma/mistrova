@@ -5,35 +5,25 @@
     "from": "Thamarassery",
     "to": "Vythiri",
     "lengthKm": 30.6,
-    "travelMin": 68,
-    "freeFlowMin": 65,
-    "delayMin": 3,
-    "avgSpeedKmh": 27,
-    "sections": [
-      {
-        "from": 0.043,
-        "to": 0.048,
-        "kind": "JAM",
-        "magnitude": "major",
-        "delayMin": 3,
-        "speedKmh": 3,
-        "where": "near Thamarassery town"
-      }
-    ]
+    "travelMin": 50,
+    "freeFlowMin": 50,
+    "delayMin": 0,
+    "avgSpeedKmh": 36.5,
+    "sections": []
   },
   "descent": {
     "from": "Vythiri",
     "to": "Thamarassery",
     "lengthKm": 30.6,
-    "travelMin": 62,
-    "freeFlowMin": 62,
+    "travelMin": 47,
+    "freeFlowMin": 47,
     "delayMin": 0,
-    "avgSpeedKmh": 29.7,
+    "avgSpeedKmh": 39.3,
     "sections": []
   },
-  "updated": "2026-12-27T15:31:31.749Z",
+  "updated": "2026-12-27T20:03:34.423Z",
   "incidents": [],
-  "incidentsChecked": "2026-12-27T15:31:31.801Z",
+  "incidentsChecked": "2026-12-27T20:03:34.447Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -41,30 +31,20 @@
         "from": "Thamarassery",
         "to": "Vythiri",
         "lengthKm": 30.6,
-        "travelMin": 68,
-        "freeFlowMin": 65,
-        "delayMin": 3,
-        "avgSpeedKmh": 27,
-        "sections": [
-          {
-            "from": 0.043,
-            "to": 0.048,
-            "kind": "JAM",
-            "magnitude": "major",
-            "delayMin": 3,
-            "speedKmh": 3,
-            "where": "near Thamarassery town"
-          }
-        ]
+        "travelMin": 50,
+        "freeFlowMin": 50,
+        "delayMin": 0,
+        "avgSpeedKmh": 36.5,
+        "sections": []
       },
       "descent": {
         "from": "Vythiri",
         "to": "Thamarassery",
         "lengthKm": 30.6,
-        "travelMin": 62,
-        "freeFlowMin": 62,
+        "travelMin": 47,
+        "freeFlowMin": 47,
         "delayMin": 0,
-        "avgSpeedKmh": 29.7,
+        "avgSpeedKmh": 39.3,
         "sections": []
       }
     },
@@ -74,30 +54,20 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 190,
-        "freeFlowMin": 187,
-        "delayMin": 3,
-        "avgSpeedKmh": 26.6,
-        "sections": [
-          {
-            "from": 0.015,
-            "to": 0.017,
-            "kind": "JAM",
-            "magnitude": "major",
-            "delayMin": 3,
-            "speedKmh": 3,
-            "where": "near Thamarassery town"
-          }
-        ]
+        "travelMin": 160,
+        "freeFlowMin": 160,
+        "delayMin": 0,
+        "avgSpeedKmh": 31.6,
+        "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 185,
-        "freeFlowMin": 185,
+        "travelMin": 171,
+        "freeFlowMin": 171,
         "delayMin": 0,
-        "avgSpeedKmh": 27.4,
+        "avgSpeedKmh": 29.6,
         "sections": []
       }
     }
