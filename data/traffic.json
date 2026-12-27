@@ -8,7 +8,7 @@
     "travelMin": 50,
     "freeFlowMin": 50,
     "delayMin": 0,
-    "avgSpeedKmh": 36.5,
+    "avgSpeedKmh": 36.4,
     "sections": []
   },
   "descent": {
@@ -18,12 +18,12 @@
     "travelMin": 47,
     "freeFlowMin": 47,
     "delayMin": 0,
-    "avgSpeedKmh": 39.3,
+    "avgSpeedKmh": 39.2,
     "sections": []
   },
-  "updated": "2026-12-27T20:03:34.423Z",
+  "updated": "2026-12-27T23:54:50.754Z",
   "incidents": [],
-  "incidentsChecked": "2026-12-27T20:03:34.447Z",
+  "incidentsChecked": "2026-12-27T23:54:50.801Z",
   "corridors": {
     "ghat": {
       "label": "Thamarassery Churam Pass (NH 766)",
@@ -34,7 +34,7 @@
         "travelMin": 50,
         "freeFlowMin": 50,
         "delayMin": 0,
-        "avgSpeedKmh": 36.5,
+        "avgSpeedKmh": 36.4,
         "sections": []
       },
       "descent": {
@@ -44,7 +44,7 @@
         "travelMin": 47,
         "freeFlowMin": 47,
         "delayMin": 0,
-        "avgSpeedKmh": 39.3,
+        "avgSpeedKmh": 39.2,
         "sections": []
       }
     },
@@ -54,20 +54,20 @@
         "from": "Thamarassery",
         "to": "Muthanga",
         "lengthKm": 84.5,
-        "travelMin": 160,
-        "freeFlowMin": 160,
+        "travelMin": 162,
+        "freeFlowMin": 162,
         "delayMin": 0,
-        "avgSpeedKmh": 31.6,
+        "avgSpeedKmh": 31.3,
         "sections": []
       },
       "descent": {
         "from": "Muthanga",
         "to": "Thamarassery",
         "lengthKm": 84.5,
-        "travelMin": 171,
-        "freeFlowMin": 171,
+        "travelMin": 170,
+        "freeFlowMin": 170,
         "delayMin": 0,
-        "avgSpeedKmh": 29.6,
+        "avgSpeedKmh": 29.9,
         "sections": []
       }
     }
